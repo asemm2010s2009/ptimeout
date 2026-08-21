@@ -1,0 +1,13 @@
+[package]
+name = "ptimeout"
+version = "0.1.0"
+edition = "2021"
+authors = ["asemm2010s2009"]
+description = "Run a command under a hard wall-clock deadline"
+license = "MIT"
+
+[dependencies]
+
+[[bin]]
+name = "ptimeout"
+path = "src/main.rs"
