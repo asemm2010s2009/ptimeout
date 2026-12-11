@@ -44,3 +44,8 @@ fn kills_a_command_that_overruns() {
     assert!(matches!(report.outcome, Outcome::TimedOut { .. }));
     assert_eq!(report.outcome.exit_code(), 124);
 }
+
+#[test]
+fn timeout_exit_code_matches_the_documented_value() {
+    assert_eq!(runner::TIMEOUT_EXIT_CODE, 124);
+}
